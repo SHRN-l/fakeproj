@@ -1,0 +1,84 @@
+/* PlayerInfo.css */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('./img/gk_new_bg.jpg'); /* Use your actual background image path */
+  background-color: #1a1a1a; /* Fallback color if the image doesn't load */
+  background-repeat: repeat; /* Ensure the background repeats */
+  background-size: auto; /* Adjust size based on your design */
+  color: white; /* Change text color for better contrast */
+}
+
+.player-container{
+  margin-top:8250px; /* Add margin-top to create space below the navbar */
+}
+
+.player-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; /* Center the cards */
+  padding: 20px; /* Add some padding around the cards */
+  
+}
+
+.player-card {
+  width: 200px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+  background-color: #333; /* Add a background color to cards */
+}
+
+h1, h3 {
+  color: yellow;
+}
+
+.p1 {
+  color: yellow;
+}
+
+.player-card:hover {
+  transform: scale(1.05);
+}
+
+.player-image {
+  width: 100%;
+  height: auto; /* Change height to auto for better aspect ratio */
+  max-height: 150px; /* Set a maximum height */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.modal {
+  position: fixed; /* Change to fixed for better scrolling behavior */
+  top: 0;
+  left: 100; /* Align modal to the left */
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Slightly darker for better contrast */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+}
+
+.close-button {
+    position: absolute;
+    top:10px; 
+    right:10px; 
+    font-size:20px; 
+    cursor:pointer; 
+}

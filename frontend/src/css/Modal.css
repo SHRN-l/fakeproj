@@ -1,0 +1,101 @@
+/* Modal Overlay for Background */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(243, 243, 243); /* Semi-transparent background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  /* Modal Container */
+  .modal {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%; /* Adjust width to fit more fields horizontally */
+    max-width: 900px; /* Maximum width */
+    max-height: 90vh; /* Vertical limit to avoid overflow */
+    overflow-y: auto; /* Scroll if content exceeds max height */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Modal Title */
+  .modal h3 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: #333;
+  }
+  
+  /* Form Row: Flex Container for Fields */
+  .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Space between fields */
+    margin-bottom: 15px;
+  }
+  
+  /* Form Group for Each Field */
+  .form-group {
+    flex: 1 1 30%; /* Allows 3 fields per row on wide screens */
+    min-width: 150px; /* Minimum width to keep fields readable */
+  }
+  
+  /* Label Styling */
+  .form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+  }
+  
+  /* Input Field Styling */
+  .form-group input {
+    width: 100%; /* Full width for flexible layout */
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 1em;
+  }
+  
+  /* Button Styling */
+  .submit-button,
+  .close-button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+  }
+  
+  /* Submit Button */
+  .submit-button {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  /* Close Button */
+  .close-button {
+    background-color: red;
+    color: white;
+    margin-left: 10px;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 600px) {
+    .form-group {
+      flex: 1 1 100%; /* Stacks fields in one column on small screens */
+    }
+  
+    .modal {
+      width: 90%; /* Adjusts modal width on small screens */
+      max-width: none;
+    }
+  }
+  
